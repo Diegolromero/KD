@@ -1,0 +1,20 @@
+[
+  {
+    "codigo": "001",
+    "nombre": "AF1",
+    "tipo": "calzado",
+    "tallasDisponibles": ["35","36","37","38","39","40","41","42"]
+  },
+  {
+    "codigo": "002",
+    "nombre": "Campus",
+    "tipo": "calzado",
+    "tallasDisponibles": ["35","36","37","38","39","40","41","42"]
+  },
+  {
+    "codigo": "003",
+    "nombre": "Camiseta Selección Colombia",
+    "tipo": "ropa",
+    "tallasDisponibles": ["S","M","L","XL","2XL"]
+  }
+]
